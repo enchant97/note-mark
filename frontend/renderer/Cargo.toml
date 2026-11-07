@@ -2,7 +2,7 @@
 name = "renderer"
 version = "1.1.1"
 edition = "2024"
-rust-version = "1.92"
+rust-version = "1.99"
 description = "markdown renderer for Note Mark frontend"
 repository = "https://github.com/enchant97/note-mark"
 license = "AGPL-3.0-only"
