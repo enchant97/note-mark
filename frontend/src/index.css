@@ -114,6 +114,12 @@
         img {
             @apply shadow-glass rounded-box;
         }
+
+        a {
+            /* fixes #287; image with link from extending beyond image */
+            display: inline-block;
+            width: fit-content
+        }
     }
 
     .input {
