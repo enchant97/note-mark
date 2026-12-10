@@ -158,6 +158,9 @@ func (s *AuthService) getOrCreateOidcUser(username string, userSub string) (uuid
 	})
 	err = core.WrapDbError(err)
 	if errors.Is(err, core.ErrNotFound) {
+		if !s.appConfig.OIDC.EnableUserCreation {
+			return uuid.Nil, core.ErrFeatureDisabled
+		}
 		tx, err := s.dao.DB.BeginTx(context.Background(), &sql.TxOptions{})
 		if err != nil {
 			return uuid.Nil, err

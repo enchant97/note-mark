@@ -12,8 +12,8 @@ Added a access-control check for the destination path as well as source path.
 - affected versions: `>= 1.0.0, <= 1.1.0`
 - patched versions: `>=1.1.0`
 - cwe: `CWE-862`
-- cve: `6.5/10`
-- score: `Moderate`
+- cve: `-`
+- score: `6.5/10`
 - credit:
     - [@brx-zyy](https://github.com/brx-zyy) (reporter)
 - more info: <https://github.com/enchant97/note-mark/security/advisories/GHSA-6p2v-mc83-63wr>
