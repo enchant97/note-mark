@@ -5,7 +5,7 @@ title: Environment Setup
 ## Requirements
 - [Run Tool](https://github.com/enchant97/run-tool)
 - Backend Development
-    - Go (1.26)
+    - Go (1.27)
 - Frontend Development
     - Rust
     - Node.js (24) & pnpm
